@@ -1,15 +1,15 @@
 {
   "rules_total": 349,
-  "converted_total": 204,
-  "skipped_total": 145,
+  "converted_total": 257,
+  "skipped_total": 92,
   "converted_by_provider": {
     "github": 188,
-    "fdroid": 16
+    "fdroid": 16,
+    "gitlab": 12,
+    "coolapk": 41
   },
   "skipped_by_reason": {
     "Google Play (no provider)": 79,
-    "CoolApk (no provider)": 41,
-    "GitLab (no luaclass provider yet)": 12,
     "Magisk module target (no Magisk package kind yet)": 8,
     "手机乐园 (no provider)": 3,
     "duplicate package id android/github/SimpleMobileTools/Simple-Gallery/com.simplemobiletools.gallery.pro": 1,
@@ -71,15 +71,40 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/com.lerist.xposed.apptranslator": {
+      "file": "AppTranslator.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/gitlab/AuroraOSS/AppWarden/com.aurora.warden": {
+      "file": "AppWarden.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
+    "android/gitlab/axet/android-audio-recorder/com.github.axet.audiorecorder": {
+      "file": "Audio Recorder.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/f-droid/app/com.aurora.adroid": {
       "file": "Aurora Droid.json",
       "provider": "fdroid",
       "endpoint_id": "official"
     },
+    "android/gitlab/AuroraOSS/AuroraStore/com.aurora.store": {
+      "file": "Aurora Store.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/github/jamie-mh/AuthenticatorPro/me.jmh.authenticatorpro": {
       "file": "AuthenticatorPro.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/org.autojs.autojspro": {
+      "file": "Autojs.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/deckerst/aves/deckers.thibault.aves": {
       "file": "AvesGallery.json",
@@ -95,6 +120,11 @@
       "file": "BiliRoaming.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/gitlab/axet/android-binaural-beats/com.github.axet.binauralbeats": {
+      "file": "Binaural Beats.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
     },
     "android/github/bitwarden/mobile/com.x8bit.bitwarden": {
       "file": "Bitwarden.json",
@@ -136,10 +166,25 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/org.cnodejs.android.md": {
+      "file": "CNode.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/gitlab/axet/android-call-recorder/com.github.axet.callrecorder": {
+      "file": "Call Recorder.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/github/catogram/catogram/ua.itaysonlab.messenger": {
       "file": "Catogram.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/make.more.r2d2.cellular_pro": {
+      "file": "CelluarPro.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/feilongfl/Cimoc/com.hiroshi.cimoc": {
       "file": "Cimoc.json",
@@ -181,10 +226,20 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/gitlab/axet/android-darkness-immunity/com.github.axet.darknessimmunity": {
+      "file": "Darkness Immunity.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/github/sakusaku3939/DeepLAndroid/com.example.deeplviewer": {
       "file": "DeepL.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.linroid.dora": {
+      "file": "Dorajs.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/Haleydu/Du/com.haleydu.du": {
       "file": "Du.json",
@@ -200,6 +255,16 @@
       "file": "Easy163.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/me.rosuh.easywatermark": {
+      "file": "EasyWatermark.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/gitlab/NekoInverter/EhViewer/io.github.nekoinverter.ehviewer": {
+      "file": "EhViewer.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
     },
     "android/github/Ehviewer-Overhauled/Ehviewer/moe.tarsin.ehviewer": {
       "file": "EhviewerMD.json",
@@ -251,6 +316,16 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/coolapk/com.xloger.exlink.app": {
+      "file": "FuckUBrowser.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/com.oasisfeng.greenify": {
+      "file": "GreenNify.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/PureDark/H-Viewer/ml.puredark.hviewer": {
       "file": "H-Viewer.json",
       "provider": "github",
@@ -261,10 +336,20 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/gitlab/axet/android-hourly-reminder/com.github.axet.hourlyreminder": {
+      "file": "Hourly Reminder.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/f-droid/app/threads.server": {
       "file": "IPFSLite.json",
       "provider": "fdroid",
       "endpoint_id": "official"
+    },
+    "android/coolapk/com.catchingnow.icebox": {
+      "file": "IceBox.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/fork-maintainers/iceraven-browser/io.github.forkmaintainers.iceraven": {
       "file": "Iceweasel.json",
@@ -280,6 +365,16 @@
       "file": "Imomoe.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/idm.internet.download.manager.plus": {
+      "file": "InternetDownloadManager.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/app.intra": {
+      "file": "Intra.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/SplashCodes/JAViewer/io.github.javiewer": {
       "file": "JAViewer.json",
@@ -346,10 +441,20 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/com.whatsbug.litiaotiao": {
+      "file": "Litiaotiao.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/localsend/localsend/org.localsend.localsend_app": {
       "file": "LocalSend.json",
       "provider": "github",
       "hub_name": "GitHub(加速)"
+    },
+    "android/coolapk/com.wonderplay.mhwo": {
+      "file": "MHWo.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/topjohnwu/Magisk/com.topjohnwu.magisk": {
       "file": "Magisk.json",
@@ -371,6 +476,16 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/cn.nr19.mbrowser": {
+      "file": "Mbrowser.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/gitlab/axet/android-media-merger/com.github.axet.mover": {
+      "file": "Media Merger.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/github/yueeng/meitu/io.github.yueeng.aitaotu": {
       "file": "Meitu.json",
       "provider": "github",
@@ -385,6 +500,11 @@
       "file": "MiPushFramework.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/cn.sunshinesudio.libv": {
+      "file": "MiaoDi.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/koharubiyori/MoegirlViewer/com.moegirlviewer": {
       "file": "MoegirlViewer.json",
@@ -410,6 +530,16 @@
       "file": "NClientV2.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.yuanwofei.cardemulator": {
+      "file": "NFC卡模拟.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/cn.krait.nabo": {
+      "file": "Nabo.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/cylonid/NativeAlphaForAndroid/com.cylonid.nativealpha": {
       "file": "NativeAlpha.json",
@@ -470,6 +600,11 @@
       "file": "NextCloud.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/rikka.nopeeking": {
+      "file": "NoPopping.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/Jasper-1024/NoWakeLock/com.js.nowakelock": {
       "file": "NoWakeLock.json",
@@ -536,6 +671,21 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/coolapk/me.morirain.dev.iconpack.pure": {
+      "file": "PureIcon.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/hanjie.app.pureweather": {
+      "file": "PureWeather.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/com.drakeet.purewriter": {
+      "file": "PureWriter.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/alphasp/pxview/com.utopia.pxview": {
       "file": "PxView.json",
       "provider": "github",
@@ -576,6 +726,11 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/coolapk/moe.shizuku.redirectstorage": {
+      "file": "RedirectStorage.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/RetroMusicPlayer/RetroMusicPlayer/code.name.monkey.retromusic": {
       "file": "RetroMusicPlayer.json",
       "provider": "github",
@@ -590,6 +745,11 @@
       "file": "RustDesk.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/gitlab/axet/android-sms-gate/com.github.axet.smsgate": {
+      "file": "SMS Gate.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
     },
     "android/github/670848654/SakuraAnime/my.project.sakuraproject": {
       "file": "SakuraAnime.json",
@@ -836,6 +996,21 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/youqu.android.todesk": {
+      "file": "ToDesk.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/gitlab/axet/android-tone-generator/com.github.axet.tonegenerator": {
+      "file": "Tone Generator.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
+    "android/gitlab/axet/android-torrent-client/com.github.axet.torrentclient": {
+      "file": "Torrent Client.json",
+      "provider": "gitlab",
+      "hub_name": "GitLab"
+    },
     "android/github/genonbeta/TrebleShot/com.genonbeta.TrebleShot": {
       "file": "TrebleShot.json",
       "provider": "github",
@@ -881,6 +1056,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/me.ghui.v2er": {
+      "file": "V2er.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/2dust/v2rayNG/com.v2ray.ang": {
       "file": "V2rayNG.json",
       "provider": "github",
@@ -900,6 +1080,11 @@
       "file": "VancedMicroG.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/mark.via": {
+      "file": "Via.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/Sailoud/VikACG_Rescue/com.vikacg.zh.hans": {
       "file": "VikACG.json",
@@ -926,10 +1111,20 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/coolapk/com.One.WoodenLetter": {
+      "file": "WoodenLetter.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/teble/XAutoDaily/me.teble.xposed.autodaily": {
       "file": "XAutoDaily.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.mmbox.xbrowser": {
+      "file": "Xbrowser.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/f-droid/app/eu.faircode.xlua": {
       "file": "XprivacyLua.json",
@@ -945,6 +1140,11 @@
       "file": "edXposedManager.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.estrongs.android.pop": {
+      "file": "estrongs.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/PhilippC/keepass2android/keepass2android.keepass2android": {
       "file": "keepass2android.json",
@@ -981,10 +1181,35 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/cn.deepink.reader": {
+      "file": "厚墨.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/osfans/trime/com.osfans.trime": {
       "file": "同文输入法.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/name.gudong.pic": {
+      "file": "咕咚云图.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/nutstore.android": {
+      "file": "坚果云.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/com.kongzue.secretinput": {
+      "file": "密码键盘（PassKeyboard）.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/com.cxincx.xxjz": {
+      "file": "小星记账.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/xyoye/DanDanPlayForAndroid/com.xyoye.dandanplay": {
       "file": "弹弹Play概念版.json",
@@ -996,15 +1221,30 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/io.ikws4.weiju": {
+      "file": "微聚.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/ekibun/QrCodeScanner/com.inklin.qrcodescanner": {
       "file": "扫一扫.json",
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/com.ss.android.ugc.aweme": {
+      "file": "抖音.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/eritpchy/FingerprintPay/com.surcumference.fingerprintpay": {
       "file": "指纹支付.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.jwg.searchEVO": {
+      "file": "搜索进化.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/nining377/dolby_beta/com.raincat.dolby_beta": {
       "file": "杜比大喇叭.json",
@@ -1016,15 +1256,35 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/com.farplace.qingzhuo": {
+      "file": "清浊.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
+    "android/coolapk/com.byyoung.setting": {
+      "file": "爱玩机工具箱（AdvSetting）.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/yueeng/hacg/io.github.yueeng.hacg": {
       "file": "琉璃神社.json",
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/coolapk/me.gfuil.bmap": {
+      "file": "白马地图（Bmap）.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
+    },
     "android/github/yuuwill/1024app-android/com.cl.newt66y": {
       "file": "草榴社区.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/cn.skyrin.ntfh": {
+      "file": "通知助手.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     },
     "android/github/gedoor/MyBookshelf/com.gedoor.monkeybook": {
       "file": "阅读2.0.json",
@@ -1035,6 +1295,11 @@
       "file": "阅读3.0.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/coolapk/com.ss.android.lark": {
+      "file": "飞书.json",
+      "provider": "coolapk",
+      "hub_name": "CoolApk"
     }
   },
   "skipped": [
@@ -1059,48 +1324,12 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "AppTranslator.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "AppWarden.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "Audio Recorder.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "Aurora Store.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "Autojs.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "BEAKER.json",
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "Binaural Beats.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
       "file": "Brave.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "CNode.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "Call Recorder.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "CelluarPro.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "Chrome.json",
@@ -1109,10 +1338,6 @@
     {
       "file": "DaRemote.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Darkness Immunity.json",
-      "reason": "GitLab (no luaclass provider yet)"
     },
     {
       "file": "Deepstash.json",
@@ -1131,20 +1356,8 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "Dorajs.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "Earth.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "EasyWatermark.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "EhViewer.json",
-      "reason": "GitLab (no luaclass provider yet)"
     },
     {
       "file": "Electron.json",
@@ -1157,10 +1370,6 @@
     {
       "file": "FirefoxBeta.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "FuckUBrowser.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "Gboard.json",
@@ -1183,10 +1392,6 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "GreenNify.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "HBOMax.json",
       "reason": "Google Play (no provider)"
     },
@@ -1195,28 +1400,12 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "Hourly Reminder.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
       "file": "Hulu.json",
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "IceBox.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "IdleDaddy.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "InternetDownloadManager.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "Intra.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "Inware.json",
@@ -1239,14 +1428,6 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "Litiaotiao.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "MHWo.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "MXPlayer.json",
       "reason": "Google Play (no provider)"
     },
@@ -1257,18 +1438,6 @@
     {
       "file": "MasterPassword.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Mbrowser.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "Media Merger.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "MiaoDi.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "MicrosoftAuthenticator.json",
@@ -1299,24 +1468,12 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "NFC卡模拟.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "Nabo.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "Netflix.json",
       "reason": "Google Play (no provider)"
     },
     {
       "file": "NoLauncher.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "NoPopping.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "ONScripterPlus.json",
@@ -1339,24 +1496,8 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "PureIcon.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "PureWeather.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "PureWriter.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "QQ浏览器.json",
       "reason": "手机乐园 (no provider)"
-    },
-    {
-      "file": "RedirectStorage.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "RemoteFingerprintUnlock.json",
@@ -1369,10 +1510,6 @@
     {
       "file": "ResilioSync.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "SMS Gate.json",
-      "reason": "GitLab (no luaclass provider yet)"
     },
     {
       "file": "SimpleGalleryPro.json",
@@ -1395,36 +1532,16 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "ToDesk.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "Todo.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Tone Generator.json",
-      "reason": "GitLab (no luaclass provider yet)"
     },
     {
       "file": "TorBrowser.json",
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "Torrent Client.json",
-      "reason": "GitLab (no luaclass provider yet)"
-    },
-    {
-      "file": "V2er.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "VLC.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Via.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "VolumePanel.json",
@@ -1451,16 +1568,8 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "WoodenLetter.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "XPrivacyLuaPro.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Xbrowser.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "YASNAC.json",
@@ -1507,10 +1616,6 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "estrongs.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "phyphox.json",
       "reason": "Google Play (no provider)"
     },
@@ -1523,32 +1628,8 @@
       "reason": "Z直播官网 (no provider)"
     },
     {
-      "file": "厚墨.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "咕咚云图.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "坚果云.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "密码键盘（PassKeyboard）.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "密钥认证演示.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "小星记账.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "微聚.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "微软桌面（MicrosoftLauncher）.json",
@@ -1557,14 +1638,6 @@
     {
       "file": "手机连接.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "抖音.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "搜索进化.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "支付宝.json",
@@ -1583,20 +1656,8 @@
       "reason": "Google Play (no provider)"
     },
     {
-      "file": "清浊.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "爱玩机工具箱（AdvSetting）.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
       "file": "猫和汤.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "白马地图（Bmap）.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "解忧娃娃.json",
@@ -1605,14 +1666,6 @@
     {
       "file": "谁动了我的手机？.json",
       "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "通知助手.json",
-      "reason": "CoolApk (no provider)"
-    },
-    {
-      "file": "飞书.json",
-      "reason": "CoolApk (no provider)"
     },
     {
       "file": "黑阈.json",
