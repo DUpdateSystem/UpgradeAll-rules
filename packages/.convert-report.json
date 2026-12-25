@@ -1,21 +1,26 @@
 {
   "rules_total": 349,
-  "converted_total": 257,
-  "skipped_total": 92,
+  "converted_total": 344,
+  "skipped_total": 5,
   "converted_by_provider": {
     "github": 188,
     "fdroid": 16,
     "gitlab": 12,
-    "coolapk": 41
+    "coolapk": 41,
+    "google_play": 79,
+    "magisk": 8
   },
   "skipped_by_reason": {
-    "Google Play (no provider)": 79,
-    "Magisk module target (no Magisk package kind yet)": 8,
     "手机乐园 (no provider)": 3,
     "duplicate package id android/github/SimpleMobileTools/Simple-Gallery/com.simplemobiletools.gallery.pro": 1,
     "Z直播官网 (no provider)": 1
   },
   "converted": {
+    "android/google-play/com.agilebits.onepassword": {
+      "file": "1Password.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/hemker/apkgrabber/de.apkgrabber": {
       "file": "APKGrabber.json",
       "provider": "github",
@@ -35,6 +40,11 @@
       "file": "AdGuard.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.arpaplus.adminhands": {
+      "file": "AdminHands.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/beemdevelopment/Aegis/com.beemdevelopment.aegis": {
       "file": "Aegis.json",
@@ -56,10 +66,20 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.amazon.avod.thirdpartyclient": {
+      "file": "AmazonPrimeVideo.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/XTLS/AnXray/io.nekohasekai.anXray": {
       "file": "AnXray.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.alekseykozlov.AngleMeter": {
+      "file": "AngleMeter360.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/HenryQuan/AnimeOne/org.github.henryquan.animeone": {
       "file": "AnimeOne.json",
@@ -70,6 +90,11 @@
       "file": "AppManager.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/rikka.appops": {
+      "file": "AppOps.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/coolapk/com.lerist.xposed.apptranslator": {
       "file": "AppTranslator.json",
@@ -111,6 +136,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/air.thix.sciencesense.beaker": {
+      "file": "BEAKER.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/czy0729/Bangumi/com.czy0729.bangumi": {
       "file": "Bangumi.json",
       "provider": "github",
@@ -145,6 +175,11 @@
       "file": "Blokada5.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.brave.browser": {
+      "file": "Brave.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/bromite/bromite/org.bromite.bromite": {
       "file": "Bromite Browser.json",
@@ -186,6 +221,11 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.android.chrome": {
+      "file": "Chrome.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/feilongfl/Cimoc/com.hiroshi.cimoc": {
       "file": "Cimoc.json",
       "provider": "github",
@@ -221,6 +261,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.deskangel.daremote": {
+      "file": "DaRemote.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/KieronQuinn/DarQ/com.kieronquinn.app.darq": {
       "file": "DarQ.json",
       "provider": "github",
@@ -236,6 +281,26 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.deepstash": {
+      "file": "Deepstash.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/flar2.devcheck": {
+      "file": "DevCheck.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.discord": {
+      "file": "Discord.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.disney.disneyplus": {
+      "file": "Disney+.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/com.linroid.dora": {
       "file": "Dorajs.json",
       "provider": "coolapk",
@@ -250,6 +315,11 @@
       "file": "DuckDuckGo.json",
       "provider": "github",
       "hub_name": "GitHub(加速)"
+    },
+    "android/google-play/com.google.earth": {
+      "file": "Earth.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/ndroi/easy163/org.ndroi.easy163": {
       "file": "Easy163.json",
@@ -270,6 +340,11 @@
       "file": "EhviewerMD.json",
       "provider": "github",
       "hub_name": "GitHub(加速)"
+    },
+    "android/google-play/com.mahersafadi.electron": {
+      "file": "Electron.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/splitline/emina-one/com.splitline.eminaone": {
       "file": "EminaOne.json",
@@ -296,6 +371,16 @@
       "provider": "fdroid",
       "endpoint_id": "official"
     },
+    "android/google-play/com.catchingnow.np": {
+      "file": "FilterBox.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/org.mozilla.firefox_beta": {
+      "file": "FirefoxBeta.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/mozilla-mobile/fenix/org.mozilla.firefox": {
       "file": "FirefoxBrowser.json",
       "provider": "github",
@@ -321,6 +406,31 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.google.android.inputmethod.latin": {
+      "file": "Gboard.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.primatelabs.geekbench5": {
+      "file": "GeekBench5.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.github.android": {
+      "file": "Github.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.google.android.apps.tasks": {
+      "file": "GoogleTask.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.google.android.apps.translate": {
+      "file": "GoogleTranslate.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/com.oasisfeng.greenify": {
       "file": "GreenNify.json",
       "provider": "coolapk",
@@ -331,6 +441,16 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.hbo.hbonow": {
+      "file": "HBOMax.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/org.cryptors.hackuna002": {
+      "file": "Hackuna.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/Dr-TSNG/Hide-My-Applist/com.tsng.hidemyapplist": {
       "file": "HideMyApplist.json",
       "provider": "github",
@@ -340,6 +460,11 @@
       "file": "Hourly Reminder.json",
       "provider": "gitlab",
       "hub_name": "GitLab"
+    },
+    "android/google-play/com.hulu.plus": {
+      "file": "Hulu.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/f-droid/app/threads.server": {
       "file": "IPFSLite.json",
@@ -355,6 +480,11 @@
       "file": "Iceweasel.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.steevsapps.idledaddy": {
+      "file": "IdleDaddy.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/trojan-gfw/igniter/io.github.trojan_gfw.igniter": {
       "file": "Igniter.json",
@@ -376,6 +506,16 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.evo.inware": {
+      "file": "Inware.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.oasisfeng.island": {
+      "file": "Island.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/SplashCodes/JAViewer/io.github.javiewer": {
       "file": "JAViewer.json",
       "provider": "github",
@@ -396,6 +536,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/org.kde.kdeconnect_tp": {
+      "file": "KDEConnect.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/f-droid/app/fr.neamar.kiss": {
       "file": "KISS启动器.json",
       "provider": "fdroid",
@@ -410,6 +555,16 @@
       "file": "Kiwi Browser.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/app.lawnchair": {
+      "file": "Lawnchair.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.lesspass.android": {
+      "file": "Lesspass.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/zhaobozhen/LibChecker/com.absinthe.libchecker": {
       "file": "LibChecker.json",
@@ -456,6 +611,16 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.mxtech.videoplayer.ad": {
+      "file": "MXPlayer.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.nextdoordeveloper.miperf.miperf": {
+      "file": "MagiciPerf.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/topjohnwu/Magisk/com.topjohnwu.magisk": {
       "file": "Magisk.json",
       "provider": "github",
@@ -465,6 +630,11 @@
       "file": "MagiskDetector.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/de.devland.masterpassword": {
+      "file": "MasterPassword.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/mastodon/mastodon-android/org.joinmastodon.android": {
       "file": "Mastodon.json",
@@ -506,6 +676,26 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.azure.authenticator": {
+      "file": "MicrosoftAuthenticator.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.microsoft.math": {
+      "file": "MicrosoftMath.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.mojang.minecraftpe": {
+      "file": "Minecraft.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/ee.dustland.android.minesweeper": {
+      "file": "Minesweeper.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/koharubiyori/MoegirlViewer/com.moegirlviewer": {
       "file": "MoegirlViewer.json",
       "provider": "github",
@@ -516,10 +706,25 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.m2049r.xmrwallet": {
+      "file": "Monerujo.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/moonlight-stream/moonlight-android/com.limelight": {
       "file": "MoonLight.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.sparkine.muvizedge": {
+      "file": "MuvizEdge.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.juniperphoton.myersplash": {
+      "file": "MyerSplash.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/WangDaYeeeeee/Mysplash/com.wangdaye.mysplash": {
       "file": "Mysplash.json",
@@ -581,6 +786,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.netflix.mediaclient": {
+      "file": "Netflix.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/TeamNewPipe/NewPipe/org.schabi.newpipe": {
       "file": "NewPipe.json",
       "provider": "github",
@@ -601,6 +811,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.saranomy.nolauncher": {
+      "file": "NoLauncher.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/rikka.nopeeking": {
       "file": "NoPopping.json",
       "provider": "coolapk",
@@ -610,6 +825,21 @@
       "file": "NoWakeLock.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.onscripter.plus": {
+      "file": "ONScripterPlus.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.microsoft.office.officehubrow": {
+      "file": "Office.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.microsoft.office.onenote": {
+      "file": "OneNote.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/f-droid/app/com.owncloud.android": {
       "file": "OwnCloud.json",
@@ -630,6 +860,11 @@
       "file": "PhotonCamera.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.pikcloud.pikpak": {
+      "file": "PikPak.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/InfinityLoop1308/PipePipe/InfinityLoop1309.NewPipeEnhanced": {
       "file": "PipePipe.json",
@@ -730,6 +965,21 @@
       "file": "RedirectStorage.json",
       "provider": "coolapk",
       "hub_name": "CoolApk"
+    },
+    "android/google-play/ro.andreimircius.remotefingerauth": {
+      "file": "RemoteFingerprintUnlock.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/dev.kdrag0n.dyntheme": {
+      "file": "Repainter.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.resilio.sync": {
+      "file": "ResilioSync.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/RetroMusicPlayer/RetroMusicPlayer/code.name.monkey.retromusic": {
       "file": "RetroMusicPlayer.json",
@@ -896,10 +1146,20 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/google-play/com.georgie.SoundWireFree": {
+      "file": "SoundWire.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/Aefyr/SAI/com.aefyr.sai": {
       "file": "SplitAPKsInstaller.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/org.swiftapps.swiftbackup": {
+      "file": "SwiftBackup.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/fankes/TSBattery/com.fankes.tsbattery": {
       "file": "TSBattery.json",
@@ -946,10 +1206,20 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/org.telegram.messenger": {
+      "file": "Telegram.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/telegram-sms/telegram-sms/com.qwe7002.telegram_sms": {
       "file": "TelegramSMS.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.server.auditor.ssh.client": {
+      "file": "Termius.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/f-droid/app/com.termux.api": {
       "file": "Termux-API.json",
@@ -1001,10 +1271,20 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.microsoft.todos": {
+      "file": "Todo.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/gitlab/axet/android-tone-generator/com.github.axet.tonegenerator": {
       "file": "Tone Generator.json",
       "provider": "gitlab",
       "hub_name": "GitLab"
+    },
+    "android/google-play/org.torproject.torbrowser": {
+      "file": "TorBrowser.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/gitlab/axet/android-torrent-client/com.github.axet.torrentclient": {
       "file": "Torrent Client.json",
@@ -1071,6 +1351,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/org.videolan.vlc": {
+      "file": "VLC.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/YTVanced/VancedManager/com.vanced.manager": {
       "file": "VancedManager.json",
       "provider": "github",
@@ -1096,10 +1381,30 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.tombayley.volumepanel": {
+      "file": "VolumePanel.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.wo.voice2": {
+      "file": "WOMic.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/io.wallpaperengine.weclient": {
+      "file": "WallpaperEngine.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/dannyit/WechatChums/me.dannyit.wechat.chum": {
       "file": "WechatChums.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.weico.international": {
+      "file": "WeiBoInternational.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/VREMSoftwareDevelopment/WiFiAnalyzer/com.verm.wifianalyzer": {
       "file": "WiFiAnalyzer.json",
@@ -1111,6 +1416,16 @@
       "provider": "github",
       "hub_name": "GitHub(加速)"
     },
+    "android/google-play/com.riotgames.league.wildrift": {
+      "file": "WildRift.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.windyty.android": {
+      "file": "Windy.com.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/com.One.WoodenLetter": {
       "file": "WoodenLetter.json",
       "provider": "coolapk",
@@ -1120,6 +1435,11 @@
       "file": "XAutoDaily.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/eu.faircode.xlua.pro": {
+      "file": "XPrivacyLuaPro.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/coolapk/com.mmbox.xbrowser": {
       "file": "Xbrowser.json",
@@ -1131,10 +1451,65 @@
       "provider": "fdroid",
       "endpoint_id": "official"
     },
+    "android/google-play/rikka.safetynetchecker": {
+      "file": "YASNAC.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/ru.yandex.searchplugin": {
+      "file": "Yandex.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/f-droid/app/xyz.deepdaikon.zoysii": {
       "file": "Zoysii.json",
       "provider": "fdroid",
       "endpoint_id": "official"
+    },
+    "android/github/LSPosed/LSPosed/magisk/zygisk_lsposed": {
+      "file": "[Magisk]LSPosed.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/yc9559/qti-mem-opt/magisk/qti-mem-opt": {
+      "file": "[Magisk]QTI-MEM-OPT.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/RikkaApps/Riru/magisk/riru-core": {
+      "file": "[Magisk]Riru.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/LSPosed/LSPosed.github.io/magisk/zygisk_shamiko": {
+      "file": "[Magisk]Shamiko.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/RikkaApps/StorageRedirect-assets/magisk/zygisk-storage-isolation": {
+      "file": "[Magisk]Storage Redirect.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/RikkaApps/Sui/magisk/zygisk-sui": {
+      "file": "[Magisk]Sui.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/entr0pia/trichromelibrary-squoosh/magisk/trichromelibrary-squoosh": {
+      "file": "[Magisk]TrichromeLibrary-Squoosh.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/github/yc9559/uperf/magisk/uperf": {
+      "file": "[Magisk]uperf.json",
+      "provider": "magisk",
+      "hub_name": "GitHub"
+    },
+    "android/google-play/com.bilibili.app.in": {
+      "file": "bilibili.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/ElderDrivers/EdXposedManager/org.meowcat.edxposed.manager": {
       "file": "edXposedManager.json",
@@ -1151,6 +1526,11 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/de.rwth_aachen.phyphox": {
+      "file": "phyphox.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/moezbhatti/qksms/com.moez.QKSMS": {
       "file": "qksms.json",
       "provider": "github",
@@ -1165,6 +1545,11 @@
       "file": "thdog.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/com.voyagerx.scanner": {
+      "file": "vFlat.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/xManager-v2/xManager-Spotify/com.xc3fff0e.xmanager": {
       "file": "xManager.json",
@@ -1206,6 +1591,11 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/io.github.vvb2060.keyattestation": {
+      "file": "密钥认证演示.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/com.cxincx.xxjz": {
       "file": "小星记账.json",
       "provider": "coolapk",
@@ -1225,6 +1615,16 @@
       "file": "微聚.json",
       "provider": "coolapk",
       "hub_name": "CoolApk"
+    },
+    "android/google-play/com.microsoft.launcher": {
+      "file": "微软桌面（MicrosoftLauncher）.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.microsoft.appmanager": {
+      "file": "手机连接.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/ekibun/QrCodeScanner/com.inklin.qrcodescanner": {
       "file": "扫一扫.json",
@@ -1246,6 +1646,11 @@
       "provider": "coolapk",
       "hub_name": "CoolApk"
     },
+    "android/google-play/com.eg.android.AlipayGphone": {
+      "file": "支付宝.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/github/nining377/dolby_beta/com.raincat.dolby_beta": {
       "file": "杜比大喇叭.json",
       "provider": "github",
@@ -1256,6 +1661,21 @@
       "provider": "github",
       "hub_name": "GitHub"
     },
+    "android/google-play/com.qianyan.eudic": {
+      "file": "欧路词典.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/cili.niao.search.bt.ci.li": {
+      "file": "比特舟Pro.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.seekrtech.waterapp": {
+      "file": "水球清单.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
     "android/coolapk/com.farplace.qingzhuo": {
       "file": "清浊.json",
       "provider": "coolapk",
@@ -1265,6 +1685,11 @@
       "file": "爱玩机工具箱（AdvSetting）.json",
       "provider": "coolapk",
       "hub_name": "CoolApk"
+    },
+    "android/google-play/com.hidea.cat": {
+      "file": "猫和汤.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/github/yueeng/hacg/io.github.yueeng.hacg": {
       "file": "琉璃神社.json",
@@ -1280,6 +1705,16 @@
       "file": "草榴社区.json",
       "provider": "github",
       "hub_name": "GitHub"
+    },
+    "android/google-play/id.com.WorryDolls": {
+      "file": "解忧娃娃.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
+    },
+    "android/google-play/com.wtmp.svdsoftware": {
+      "file": "谁动了我的手机？.json",
+      "provider": "google_play",
+      "hub_name": "Google Play"
     },
     "android/coolapk/cn.skyrin.ntfh": {
       "file": "通知助手.json",
@@ -1304,368 +1739,20 @@
   },
   "skipped": [
     {
-      "file": "1Password.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "AdminHands.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "AmazonPrimeVideo.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "AngleMeter360.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "AppOps.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "BEAKER.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Brave.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Chrome.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "DaRemote.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Deepstash.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "DevCheck.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Discord.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Disney+.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Earth.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Electron.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "FilterBox.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "FirefoxBeta.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Gboard.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "GeekBench5.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Github.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "GoogleTask.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "GoogleTranslate.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "HBOMax.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Hackuna.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Hulu.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "IdleDaddy.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Inware.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Island.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "KDEConnect.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Lawnchair.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Lesspass.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MXPlayer.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MagiciPerf.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MasterPassword.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MicrosoftAuthenticator.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MicrosoftMath.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Minecraft.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Minesweeper.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Monerujo.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MuvizEdge.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "MyerSplash.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Netflix.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "NoLauncher.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "ONScripterPlus.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Office.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "OneNote.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
       "file": "PanDownload.json",
       "reason": "手机乐园 (no provider)"
-    },
-    {
-      "file": "PikPak.json",
-      "reason": "Google Play (no provider)"
     },
     {
       "file": "QQ浏览器.json",
       "reason": "手机乐园 (no provider)"
     },
     {
-      "file": "RemoteFingerprintUnlock.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Repainter.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "ResilioSync.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
       "file": "SimpleGalleryPro.json",
       "reason": "duplicate package id android/github/SimpleMobileTools/Simple-Gallery/com.simplemobiletools.gallery.pro (kept SimpleGallery.json)"
     },
     {
-      "file": "SoundWire.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "SwiftBackup.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Telegram.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Termius.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Todo.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "TorBrowser.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "VLC.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "VolumePanel.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "WOMic.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "WallpaperEngine.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "WeiBoInternational.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "WildRift.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Windy.com.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "XPrivacyLuaPro.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "YASNAC.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "Yandex.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "[Magisk]LSPosed.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]QTI-MEM-OPT.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]Riru.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]Shamiko.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]Storage Redirect.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]Sui.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]TrichromeLibrary-Squoosh.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "[Magisk]uperf.json",
-      "reason": "Magisk module target (no Magisk package kind yet)"
-    },
-    {
-      "file": "bilibili.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "phyphox.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "vFlat.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
       "file": "z直播-official.json",
       "reason": "Z直播官网 (no provider)"
-    },
-    {
-      "file": "密钥认证演示.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "微软桌面（MicrosoftLauncher）.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "手机连接.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "支付宝.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "欧路词典.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "比特舟Pro.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "水球清单.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "猫和汤.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "解忧娃娃.json",
-      "reason": "Google Play (no provider)"
-    },
-    {
-      "file": "谁动了我的手机？.json",
-      "reason": "Google Play (no provider)"
     },
     {
       "file": "黑阈.json",
