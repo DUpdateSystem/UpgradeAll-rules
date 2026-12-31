@@ -1,0 +1,11 @@
+{
+  "type": "generic",
+  "display_name": "Strata",
+  "generic": { "id": "strata" },
+  "platforms": ["linux", "macos", "windows"],
+  "lua": {
+    "9999.lua": {
+      "permission": ["allow_free_network"]
+    }
+  }
+}
