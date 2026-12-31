@@ -1,0 +1,12 @@
+{
+  "type": "generic",
+  "display_name": "UpgradeAll",
+  "generic": { "id": "upgradeall" },
+  "android": { "package_name": "net.xzos.upgradeall" },
+  "platforms": ["android", "linux", "macos", "windows"],
+  "lua": {
+    "9999.lua": {
+      "permission": ["allow_free_network"]
+    }
+  }
+}
