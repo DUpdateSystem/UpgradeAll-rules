@@ -72,7 +72,23 @@ Magisk 模块包使用 `github_magisk.package { name, owner, repo, module_id }`�
 `TwoFactorAuthenticator_Izzy.json` 只存在于 `dev` / `maintenance/izzy-dev-catalog`，
 而 `dev` 使用旧版规则格式，当前转换器无法读取。
 
+## 手动维护的跨平台包
+
+以下三个手工维护的包支持 Linux、macOS 和 Windows（由 `metadata.jsonc` 的 `platforms` 声明），
+不属于旧规则转换统计：
+
+- `packages/generic/github/Niko1221/Strata/`：Strata，使用 `luaclass.github_releases`。
+- `packages/generic/github/earendil-works/pi/`：Pi（npm `@earendil-works/pi-coding-agent`），
+  依赖 `>=generic/nodejs-22.19.0`，依赖清理会保留仍被使用的 Node.js。
+- `packages/generic/nodejs/`：Node.js，使用 `luaclass.nodejs_dist`。
+
+这些包需要 getter `ad2c227` 或更新版本提供的上述 provider。
+
 ## 校验状态
+
+新增跨平台包后，`getter --data-dir <dir> repo validate packages`（getter `78b3853`）对全部 347 个包通过：`valid: true`，`diagnostics: []`，`network_required: false`。
+
+以下为最初迁移 Android 包时的校验记录：
 
 `getter --data-dir <dir> repo validate packages`（getter `c7c3b86`，已包含离线 stub provider host，
 支持 GitHub、F-Droid、GitLab、酷安、Google Play 和 Magisk）对全部 344 个包通过：`valid: true`，`diagnostics: []`，

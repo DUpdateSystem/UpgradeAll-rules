@@ -1,0 +1,12 @@
+{
+  "type": "generic",
+  "display_name": "Pi",
+  "generic": { "id": "pi" },
+  "platforms": ["linux", "macos", "windows"],
+  "depends": [">=generic/nodejs-22.19.0"],
+  "lua": {
+    "9999.lua": {
+      "permission": ["allow_free_network"]
+    }
+  }
+}
