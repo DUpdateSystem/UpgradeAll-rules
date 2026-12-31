@@ -74,17 +74,28 @@ Magisk 模块包使用 `github_magisk.package { name, owner, repo, module_id }`�
 
 ## 手动维护的跨平台包
 
-以下三个手工维护的包支持 Linux、macOS 和 Windows（由 `metadata.jsonc` 的 `platforms` 声明），
+以下手工维护的包支持 Linux、macOS 和 Windows（由 `metadata.jsonc` 的 `platforms` 声明；UpgradeAll 还支持 Android），
 不属于旧规则转换统计：
 
 - `packages/generic/github/Niko1221/Strata/`：Strata，使用 `luaclass.github_releases`。
 - `packages/generic/github/earendil-works/pi/`：Pi（npm `@earendil-works/pi-coding-agent`），
   依赖 `>=generic/nodejs-22.19.0`，依赖清理会保留仍被使用的 Node.js。
+- `packages/generic/github/DUpdateSystem/UpgradeAll/`：UpgradeAll，使用单一
+  `luaclass.github_releases` 脚本支持 Android、Linux、macOS 和 Windows，需要 getter
+  `c6963f5` 或更新版本。
 - `packages/generic/nodejs/`：Node.js，使用 `luaclass.nodejs_dist`。
 
 这些包需要 getter `ad2c227` 或更新版本提供的上述 provider。
 
+为兼容已有 Android 用户和旧版 getter，原有的
+`packages/android/github/DUpdateSystem/UpgradeAll/net.xzos.upgradeall/` 保持不变，
+已跟踪该包的用户不需要迁移。
+
 ## 校验状态
+
+新增跨平台 UpgradeAll 包后，`getter --data-dir <dir> repo validate packages`（getter `c6963f5`）
+对全部 348 个包通过：`valid: true`，`diagnostics: []`，`network_required: false`。
+
 
 新增跨平台包后，`getter --data-dir <dir> repo validate packages`（getter `78b3853`）对全部 347 个包通过：`valid: true`，`diagnostics: []`，`network_required: false`。
 
